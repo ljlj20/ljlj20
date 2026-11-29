@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Laura! 👋
 
-<!--
-**ljlj20/ljlj20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in technology, entrepreneurship and building digital products.
 
-Here are some ideas to get you started:
+I've participated in two hackathons, working collaboratively with teams to develop digital solutions and website concepts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✨ Interests
+
+Product Design & UX/UI
+
+Technology & Innovation
+
+Entrepreneurship & Startups
+
+Creative Problem Solving
+
+🚀 Projects
+
+CamZen – Hackathon Project
+
+A digital platform focused on improving night-time walking safety in Camden.
+
+My contribution: Design and product development collaboration.
+
+View the project
+
+🌱 Currently exploring
+
+Learning more about technology, digital product development and the world of startups.
